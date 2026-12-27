@@ -1,0 +1,8 @@
+person,id,system,account,problem,what_to_do,urgency
+Aarti Deshpande,GCL-0181,directory,aarti.deshpande,"Left on 14 Nov 2026. Directory account still enabled on the 30 Nov 2026 review. Last logon 21 Nov 2026 16:41 UTC (22:11 IST) — after the last allowed day.","Escalate to the security lead today as possible post-exit use. Disable all of this person's accounts. Keep all logs. Do not contact the former employee.",Critical — do today
+Aarti Deshpande,GCL-0181,vpn,aarti.deshpande,"Left on 14 Nov 2026. VPN account still enabled (group: staff).","Escalate with the directory finding. Disable VPN today. Keep logs. Do not contact the former employee.",Critical — do today
+Harshad Shaikh,GCL-0182,directory,harshad.shaikh,"Left on 16 Oct 2026. Directory account still enabled on 30 Nov 2026.","Disable within 1 working day.",High
+Harshad Shaikh,GCL-0182,vpn,harshad.shaikh,"Left on 16 Oct 2026. VPN account still enabled (group: staff).","Disable within 1 working day.",High
+Madhuri Gavade,GCL-0037,vpn,madhuri.gavade,"Left on 30 Sep 2026. Directory is already disabled, but VPN is still enabled (group: admin).","Disable within 1 working day.",High
+Seema Pujari,CTR-04,directory,ext.seema.pujari,"Contractor access ended 31 Oct 2026. Directory account still enabled. Sponsor: GCL-0154.","Disable within 1 working day and tell the sponsor.",High
+Kailas Sawant,CTR-12,vpn,ext.kailas.sawant,"Contractor access ended 15 Nov 2026. Directory is already disabled, but VPN is still enabled (group: vendor). Sponsor: GCL-0188.","Disable within 1 working day and tell the sponsor.",High
